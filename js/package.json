@@ -41,7 +41,7 @@
     "watch": "nodemon --watch src -e ts,css,html --exec \"pnpm build:debug\""
   },
   "dependencies": {
-    "lightweight-charts": "^5.3.0"
+    "lightweight-charts": "^5.4.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
